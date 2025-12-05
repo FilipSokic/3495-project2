@@ -1,0 +1,9 @@
+version: 1
+datastore: 
+  filename: sales_data.json
+date_format: "%Y-%m-%d %H:%M:%S"
+scheduler:
+  interval: 5
+eventstores:
+  sales:
+    url: http://storage-svc:8090/sales

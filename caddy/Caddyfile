@@ -1,0 +1,3 @@
+:80
+
+reverse_proxy http://auth-svc:3001

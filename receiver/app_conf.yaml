@@ -1,0 +1,4 @@
+version: 1
+events:
+  sales:
+    http://storage-svc:8090/sales

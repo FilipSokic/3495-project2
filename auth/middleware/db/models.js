@@ -1,0 +1,31 @@
+const { Sequelize, DataTypes } = require('sequelize');
+const sequelize = new Sequelize(process.env.MYSQL_CONN);
+
+// Define modes to use in other files
+models = {
+    User: {
+    // Model attributes are defined here
+    username: {
+      type: DataTypes.STRING,
+      allowNull: false,
+    },
+    password: {
+      type: DataTypes.STRING,
+      allowNull: false,
+    },
+  }
+}
+
+const defineModels = (conn) => {
+    const User = conn.define(
+        'User',
+        models.User
+    )
+    return User
+}
+
+
+module.exports = {
+    models,
+    defineModels
+};
